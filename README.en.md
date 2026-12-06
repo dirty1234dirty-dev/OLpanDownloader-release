@@ -6,7 +6,7 @@
   <img alt="Support" src="https://img.shields.io/badge/support-72h%20reply-8B5CF6?style=flat-square">
 </p>
 
-<p align="center"><b>English</b> · <a href="README.md">繁體中文</a></p>
+<p align="center"><b>English</b> · <a href="README.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
 <!-- community-badges:start -->
 <p align="center">
