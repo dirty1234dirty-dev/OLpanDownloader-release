@@ -1,3 +1,5 @@
+<p align="center"><a href="README.en.md">English</a> · <b>繁體中文</b></p>
+
 # OLpanDownloader
 
 官方下載檔（Windows / Android）。
