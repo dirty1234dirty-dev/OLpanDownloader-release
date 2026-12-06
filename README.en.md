@@ -8,6 +8,15 @@
 
 <p align="center"><b>English</b> · <a href="README.md">繁體中文</a></p>
 
+<!-- community-badges:start -->
+<p align="center">
+  <a href="https://github.com/dirty1234dirty-dev/OLpanDownloader-release/graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/dirty1234dirty-dev/OLpanDownloader-release?style=flat-square"></a>
+  <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-8B5CF6?style=flat-square"></a>
+  <a href="https://github.com/dirty1234dirty-dev/OLpanDownloader-release/discussions"><img alt="Discussions" src="https://img.shields.io/badge/discussions-open-4F9DFF?style=flat-square&logo=github"></a>
+  <a href="https://olithm.com/?utm_source=github&utm_medium=funding&utm_campaign=OLpanDownloader-release"><img alt="Sponsor OLITHM" src="https://img.shields.io/badge/sponsor-OLITHM-8B5CF6?style=flat-square"></a>
+</p>
+<!-- community-badges:end -->
+
 # OLpan Downloader — Official Downloads
 
 Official Windows and Android installers for **OLpan Downloader** (formerly OLpanDownloader), a no-login, no-speed-limit cloud-drive downloader and direct-link parser.
@@ -71,6 +80,28 @@ This is the **main download repository**. A backup mirror is available at [OLpan
 - Support replies within 72 hours.
 
 ---
+
+<!-- community:start -->
+## Contributors and community
+
+<p align="center">
+  <a href="https://github.com/dirty1234dirty-dev/OLpanDownloader-release/graphs/contributors">
+    <img src="https://contrib.rocks/image?repo=dirty1234dirty-dev/OLpanDownloader-release&max=100&columns=14" alt="OLpan Downloader official downloads contributors" />
+  </a>
+</p>
+
+[Full contributor list](https://github.com/dirty1234dirty-dev/OLpanDownloader-release/graphs/contributors) · [Series contributors wall](https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/blob/main/CONTRIBUTORS.md)
+
+This repository is a documentation and download mirror; source code and binaries are governed by the product license.
+
+- [Contributing](CONTRIBUTING.md): bug reports, documentation fixes, examples, and pull requests
+- [Code of Conduct](CODE_OF_CONDUCT.md): keep discussions professional and welcoming
+- [Security policy](SECURITY.md): report vulnerabilities privately, never in a public issue
+- [Support and sponsorship](SUPPORT.md): get help, discuss partnerships, sponsor the project
+- [Discussions](https://github.com/dirty1234dirty-dev/OLpanDownloader-release/discussions): ask questions, share usage, vote on the roadmap
+
+If this project saves you time, star it, share it with someone who needs it, or support maintenance through [olithm.com](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLpanDownloader-release).
+<!-- community:end -->
 
 <details>
 <summary>🔎 關鍵詞 / Keywords：網盤下載器官方下載 · 免帳號 · 不限速 · 直鏈解析（點開展開）</summary>
