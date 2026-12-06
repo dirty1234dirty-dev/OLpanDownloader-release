@@ -69,3 +69,14 @@ This is the **main download repository**. A backup mirror is available at [OLpan
 - Card keys, plan details, and usage instructions are handled on the official platform.
 - This repository distributes installers; it does not contain the application source.
 - Support replies within 72 hours.
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：網盤下載器官方下載 · 免帳號 · 不限速 · 直鏈解析（點開展開）</summary>
+
+**繁中**：網盤下載器、免帳號下載、不限速下載、直鏈解析、百度網盤、夸克網盤、UC網盤、迅雷、139雲盤、天翼雲盤、聯通雲盤、123雲盤、阿里雲盤、城通網盤、線上播放、保留目錄層級
+
+**English**: cloud drive downloader · no login download · unlimited speed · direct link parser · baidu netdisk · quark · uc · xunlei · 139 · tianyi cloud · china unicom · 123pan · aliyun drive · chengtong · online playback
+
+</details>

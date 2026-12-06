@@ -32,3 +32,14 @@
 - 產品與帳號入口：[olithm.com](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLpanDownloader-release)
 - 下載備援鏡像：[OLpanDownloader-dl](https://github.com/dirty1234dirty-dev/OLpanDownloader-dl)
 - 客服（72 小時內回覆）：<https://www.olithm.com/support>
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：網盤下載器官方下載 · 免帳號 · 不限速 · 直鏈解析（點開展開）</summary>
+
+**繁中**：網盤下載器、免帳號下載、不限速下載、直鏈解析、百度網盤、夸克網盤、UC網盤、迅雷、139雲盤、天翼雲盤、聯通雲盤、123雲盤、阿里雲盤、城通網盤、線上播放、保留目錄層級
+
+**English**: cloud drive downloader · no login download · unlimited speed · direct link parser · baidu netdisk · quark · uc · xunlei · 139 · tianyi cloud · china unicom · 123pan · aliyun drive · chengtong · online playback
+
+</details>
