@@ -55,7 +55,7 @@
 
 [完整贡献名单](https://github.com/dirty1234dirty-dev/OLpanDownloader-release/graphs/contributors) · [系列贡献墙](https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/blob/main/CONTRIBUTORS.md)
 
-这个仓库是产品文档与下载镜像，原代码与二进位文件依产品授权提供。
+这个仓库的产品文档以 AGPL-3.0 授权；产品原代码与二进位文件依产品授权提供。
 
 - [参与贡献](CONTRIBUTING.md)：问题回报、文档修正、范例补充、PR
 - [行为准则](CODE_OF_CONDUCT.md)：让讨论保持专业与友善

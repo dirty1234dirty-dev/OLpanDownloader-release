@@ -92,7 +92,7 @@ This is the **main download repository**. A backup mirror is available at [OLpan
 
 [Full contributor list](https://github.com/dirty1234dirty-dev/OLpanDownloader-release/graphs/contributors) · [Series contributors wall](https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/blob/main/CONTRIBUTORS.md)
 
-This repository is a documentation and download mirror; source code and binaries are governed by the product license.
+This repository's documentation is licensed AGPL-3.0; product source code and binaries are governed by the product license.
 
 - [Contributing](CONTRIBUTING.md): bug reports, documentation fixes, examples, and pull requests
 - [Code of Conduct](CODE_OF_CONDUCT.md): keep discussions professional and welcoming
